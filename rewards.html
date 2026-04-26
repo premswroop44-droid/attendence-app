@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bal Sanskar Rewards</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body data-page="rewards">
+    <div id="loader" class="loader-overlay">
+      <div class="loader-content">
+        <div class="lotus-ring"></div>
+        <p>Loading Rewards...</p>
+      </div>
+    </div>
+
+    <header class="hero">
+      <div class="hero-top">
+        <div class="brand">Bal Sanskar Attendance & Reward System</div>
+        <nav class="nav-links">
+          <a href="./index.html" data-nav="dashboard">Dashboard</a>
+          <a href="./attendance.html" data-nav="attendance">Attendance</a>
+          <a href="./students.html" data-nav="students">Students</a>
+          <a href="./rewards.html" data-nav="rewards">Rewards</a>
+        </nav>
+      </div>
+      <p class="hero-subtitle">Track streaks, tokens, and gift eligibility.</p>
+    </header>
+
+    <main class="container">
+      <section class="panel">
+        <h2>Gift Eligibility (5 Sundays)</h2>
+        <ul id="gift-eligible-list" class="list"></ul>
+      </section>
+
+      <section class="panel two-col">
+        <div>
+          <h2>5 Consecutive Sundays</h2>
+          <ul id="streak5-list" class="list"></ul>
+        </div>
+        <div>
+          <h2>4 Consecutive Sundays</h2>
+          <ul id="streak4-list" class="list"></ul>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>Token Leaderboard</h2>
+        <div id="token-board" class="students-grid"></div>
+      </section>
+    </main>
+
+    <div id="toast-container" class="toast-container"></div>
+
+    <script type="module" src="./js/rewards.js"></script>
+  </body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bal Sanskar Attendance</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body data-page="attendance">
+    <div id="loader" class="loader-overlay">
+      <div class="loader-content">
+        <div class="lotus-ring"></div>
+        <p>Loading Attendance...</p>
+      </div>
+    </div>
+
+    <header class="hero">
+      <div class="hero-top">
+        <div class="brand">Bal Sanskar Attendance & Reward System</div>
+        <nav class="nav-links">
+          <a href="./index.html" data-nav="dashboard">Dashboard</a>
+          <a href="./attendance.html" data-nav="attendance">Attendance</a>
+          <a href="./students.html" data-nav="students">Students</a>
+          <a href="./rewards.html" data-nav="rewards">Rewards</a>
+        </nav>
+      </div>
+      <p class="hero-subtitle">Sunday attendance management with instant save.</p>
+    </header>
+
+    <main class="container">
+      <section class="panel">
+        <h2>Attendance Controls</h2>
+        <div class="control-row">
+          <label for="attendance-date">Sunday Date</label>
+          <input id="attendance-date" type="date" />
+          <button class="btn btn-success" id="mark-all-present">Mark All Present</button>
+          <button class="btn btn-danger" id="reset-attendance">Reset Attendance (Date)</button>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>Mark Present / Absent</h2>
+        <div id="attendance-list" class="students-grid"></div>
+      </section>
+    </main>
+
+    <div id="toast-container" class="toast-container"></div>
+
+    <script type="module" src="./js/attendance.js"></script>
+  </body>
+</html>

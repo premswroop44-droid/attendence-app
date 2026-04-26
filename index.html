@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bal Sanskar Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body data-page="dashboard">
+    <div id="loader" class="loader-overlay">
+      <div class="loader-content">
+        <div class="lotus-ring"></div>
+        <p>Loading Bal Sanskar Dashboard...</p>
+      </div>
+    </div>
+
+    <header class="hero">
+      <div class="hero-top">
+        <div class="brand">Bal Sanskar Attendance & Reward System</div>
+        <nav class="nav-links">
+          <a href="./index.html" data-nav="dashboard">Dashboard</a>
+          <a href="./attendance.html" data-nav="attendance">Attendance</a>
+          <a href="./students.html" data-nav="students">Students</a>
+          <a href="./rewards.html" data-nav="rewards">Rewards</a>
+        </nav>
+      </div>
+      <p class="hero-subtitle">Track Sundays, reward consistency, and celebrate young achievers.</p>
+    </header>
+
+    <main class="container">
+      <section class="grid-4" id="dashboard-cards">
+        <article class="card">
+          <h3>Total Students</h3>
+          <p id="total-students">0</p>
+        </article>
+        <article class="card">
+          <h3>Present This Sunday</h3>
+          <p id="present-today">0</p>
+        </article>
+        <article class="card">
+          <h3>Absent This Sunday</h3>
+          <p id="absent-today">0</p>
+        </article>
+        <article class="card">
+          <h3>Top Students</h3>
+          <p id="top-students">-</p>
+        </article>
+      </section>
+
+      <section class="panel">
+        <h2>Quick Insights</h2>
+        <div class="two-col">
+          <div>
+            <h3>5 Sunday Streak</h3>
+            <ul id="streak5-list" class="list"></ul>
+          </div>
+          <div>
+            <h3>10+ Token Champions</h3>
+            <ul id="token10-list" class="list"></ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="toast-container" class="toast-container"></div>
+
+    <script type="module" src="./js/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bal Sanskar Students</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body data-page="students">
+    <div id="loader" class="loader-overlay">
+      <div class="loader-content">
+        <div class="lotus-ring"></div>
+        <p>Loading Students...</p>
+      </div>
+    </div>
+
+    <header class="hero">
+      <div class="hero-top">
+        <div class="brand">Bal Sanskar Attendance & Reward System</div>
+        <nav class="nav-links">
+          <a href="./index.html" data-nav="dashboard">Dashboard</a>
+          <a href="./attendance.html" data-nav="attendance">Attendance</a>
+          <a href="./students.html" data-nav="students">Students</a>
+          <a href="./rewards.html" data-nav="rewards">Rewards</a>
+        </nav>
+      </div>
+      <p class="hero-subtitle">Add, edit, and manage student records.</p>
+    </header>
+
+    <main class="container">
+      <section class="panel">
+        <h2>Student Management</h2>
+        <form id="student-form" class="form-row">
+          <input type="hidden" id="student-id" />
+          <input type="text" id="student-name" placeholder="Student name" required />
+          <button class="btn btn-primary" type="submit" id="save-student">Add Student</button>
+          <button class="btn btn-light" type="button" id="cancel-edit">Cancel Edit</button>
+        </form>
+      </section>
+
+      <section class="panel">
+        <h2>All Students</h2>
+        <div class="toolbar">
+          <input type="text" id="search-students" placeholder="Search students..." />
+        </div>
+        <div id="students-list" class="students-grid"></div>
+      </section>
+    </main>
+
+    <div id="toast-container" class="toast-container"></div>
+
+    <script type="module" src="./js/students.js"></script>
+  </body>
+</html>
